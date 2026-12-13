@@ -18,5 +18,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python bot.py
         env:
-          BINANCE_TESTNET_KEY: ${{ secrets.BINANCE_TESTNET_KEY }}
-          BINANCE_TESTNET_SECRET: ${{ secrets.BINANCE_TESTNET_SECRET }}
+          ALPACA_KEY: ${{ secrets.ALPACA_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
